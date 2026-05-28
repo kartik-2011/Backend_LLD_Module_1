@@ -22,6 +22,7 @@ import java.util.concurrent.Future;
           List<Integer> leftHalf = new ArrayList<>();
           List<Integer> rightHalf = new ArrayList<>();
 
+          
           for(int i=0;i<n/2;i++)
           {
             leftHalf.add(listToSort.get(i));

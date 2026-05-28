@@ -1,0 +1,13 @@
+package org.adderSubtractorSynchMethod;
+
+public class Count {
+    private int value;
+
+    public synchronized void addValue(int i){
+        value+=i;
+    }
+    public int getValue()
+    {
+        return value;
+    }
+}
